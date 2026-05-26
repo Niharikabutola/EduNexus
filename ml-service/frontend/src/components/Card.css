@@ -1,0 +1,51 @@
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+
+  width: 260px;
+  min-height: 200px;   /* ✅ flexible instead of fixed */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  color: #0f172a;
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+/* Table styling (important for your design) */
+.card-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.card-table td {
+  padding: 8px 4px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.card-table tr:last-child td {
+  border-bottom: none;
+}
+
+.card-table td:first-child {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.card-table td:last-child {
+  text-align: right;
+  font-weight: 600;
+  color: #1e293b;
+}
